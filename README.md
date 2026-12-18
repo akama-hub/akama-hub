@@ -1,30 +1,3 @@
-### Hi there 👋 <br> This is akama-hub git page.
+<p><a href="https://akama-hub.github.io/"><picture><source media="(max-width: 600px)" srcset="assets/hero-m.svg"><img src="assets/hero.svg" width="100%" align="top" alt="akama. Step by Step, Shape Tomorrow."></picture></a><picture><source media="(max-width: 600px)" srcset="assets/intro-m.svg"><img src="assets/intro.svg" width="100%" align="top" alt="Hi, I&#39;m Akama, a software engineer. I develop AI in my main job and build web systems on the side. I don&#39;t stop at the model: I work on turning it into something people use in their daily work."></picture><picture><source media="(max-width: 600px)" srcset="assets/recommendation-m.svg"><img src="assets/recommendation.svg" width="100%" align="top" alt="Recommendation platform: Uses a two-tower model to suggest items that suit each user"></picture><picture><source media="(max-width: 600px)" srcset="assets/search-m.svg"><img src="assets/search.svg" width="100%" align="top" alt="Search platform: Combines KNN to narrow down candidates with a DNN to rank them"></picture><picture><source media="(max-width: 600px)" srcset="assets/pathology-m.svg"><img src="assets/pathology.svg" width="100%" align="top" alt="Tissue detection in pathology images: Fine-tunes a foundation model to detect tissues in an image"></picture><picture><source media="(max-width: 600px)" srcset="assets/expert-agents-m.svg"><img src="assets/expert-agents.svg" width="100%" align="top" alt="Expert agents: Puts experts&#39; knowledge into words so that non-experts can create the same kind of work"></picture><picture><source media="(max-width: 600px)" srcset="assets/tech-m.svg"><img src="assets/tech.svg" width="100%" align="top" alt="Tech I use. AI / Data: Python, PyTorch, Vertex AI, BigQuery, OpenSearch. Web: TypeScript, Next.js, Angular, Supabase, Firebase. Other: AWS, Google Cloud, C, C# / Unity"></picture><a href="https://ccnc2023.ieee-ccnc.org/detailed-program"><picture><source media="(max-width: 600px)" srcset="assets/research-m.svg"><img src="assets/research.svg" width="100%" align="top" alt="Deep Reinforcement Learning Model Design and Transmission for Network Delay Compensation in 3D Online Shooting Game, presented at IEEE CCNC 2023"></picture></a><a href="https://akama-hub.github.io/"><img src="assets/link-portfolio.svg" width="50%" align="top" alt="Portfolio (Japanese)"></a><a href="https://gist.github.com/akama-hub"><img src="assets/link-gist.svg" width="50%" align="top" alt="Gist"></a></p>
 
-I studied machine learning on Python and Developing Online games on Unity.<br>
-I presentated "Deep Reinforcement Learning Model Design and Transmission for Network Delay Compensation in 3D Online Shooting Game" on [IEEE Consumer Communications & Networking Conference](https://ccnc2023.ieee-ccnc.org/detailed-program).<br>
-
-I’m currently learning Web Developement.
-(Frontend: Angular, Nextjs, Backend: Django × uWsgi, DB: Postgres, MySQL)
-
-Thank you for visiting.
-
-[My portfolio](https://akama-hub.github.io/)
-
-[GitHub gist](https://gist.github.com/akama-hub)
-
-<!-- [![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=akama-hub)](https://github.com/anuraghazra/github-readme-stats) -->
-
-<!--
-**akama-hub/akama-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<sub>Descriptions of client work are kept general for confidentiality.</sub>
